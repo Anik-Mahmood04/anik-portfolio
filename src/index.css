@@ -550,3 +550,7 @@ footer h2 { font-size: 19px; font-weight: 700; font-stretch: 108%; letter-spacin
 @media (max-width: 380px) { .shot span { left: 8px; right: 8px; bottom: 8px; width: fit-content; padding-inline: 10px; gap: 6px; font-size: 12px; letter-spacing: -.01em } .numbers dd { font-size: 31px } .numbers dl div { padding-right: 8px } .numbers dl div + div { padding-left: 16px } }
 @media (min-width: 821px) and (max-width: 1100px) { .facts dd { font-size: 26px } .facts div { padding-inline: 12px } }
 @media (max-width: 380px) { .cases .shot span, .shot span { white-space: normal; text-align: left; line-height: 1.3; border-radius: 14px } }
+
+/* Netlify's free plan puts a badge in the bottom right corner: keep the WhatsApp and top buttons above it */
+:root:has(#nl-badge-frame) .wa { bottom: 72px } :root:has(#nl-badge-frame) .totop { bottom: 142px }
+:root:has(#nl-badge-frame) footer { padding-bottom: 78px }
